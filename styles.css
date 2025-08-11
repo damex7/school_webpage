@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+}
+
+.container{
+    background-color: white;
+    padding: 10px;
+}
+.brief p{
+    padding: 50px;
+    color: black;
+    justify-self: center;
+    text-align:inherit;
+}
+
+.infodiv{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.info{
+    justify-items: center;
+    /* position: relative; */
+    justify-self: center;
+    height: 300px;
+    width: 350px;
+    box-shadow: 0px 0px 2px;
+    background-color: whitesmoke;
+    
+}
+
+.info, .infotitle, .infotext, ul li{
+    list-style-type: none;
+    padding: 2px;
+}
+
+.infotext{
+    position: relative;
+    text-align: center;
+}
+
